@@ -1,0 +1,84 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: £gVision V5.43.1.0
+Copyright (C) 2025 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: §õ ©Ó¿Î, ncu, LIC=----
+ 
+Tool Versions:
+Toolchain:       MDK-Lite  Version: 5.43.0.0
+Toolchain Path:  C:\Users\user\AppData\Local\Keil_v5\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.24
+Assembler:       Armasm.exe V6.24
+Linker/Locator:  ArmLink.exe V6.24
+Library Manager: ArmAr.exe V6.24
+Hex Converter:   FromElf.exe V6.24
+CPU DLL:         SARMCM3.DLL V5.43.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      UL2CM3.DLL V1.164.16.0
+Dialog DLL:      TCM.DLL V1.56.6.0
+ 
+<h2>Project:</h2>
+D:\FreeRTOS\04_Race Condition\Project\Fire_FreeRTOS\Fire_FreeRTOS.uvprojx
+Project File Date:  04/24/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.24', folder: 'C:\Users\user\AppData\Local\Keil_v5\ARM\ARMCLANG\Bin'
+Build target 'Target_1'
+../../User/main.c(1): warning: In file included from...
+../../Freertos/Source/include\FreeRTOS.h(8): warning: In file included from...
+../../Freertos/Source/include\list.h(6): warning: In file included from...
+../../Freertos/Source/include\portmacro.h(97): warning: 'portENABLE_INTERRUPTS' macro redefined [-Wmacro-redefined]
+   97 | #define portENABLE_INTERRUPTS()                   vPortSetBASEPRI( 0 )
+      |         ^
+../../Freertos/Source/include\portmacro.h(73): note: previous definition is here
+   73 | #define portENABLE_INTERRUPTS() vPortSetBASEPRI(0)
+      |         ^
+../../User/main.c(2): warning: In file included from...
+../../Freertos/Source/include\task.h(46): warning: 'taskEXIT_CRITICAL' macro redefined [-Wmacro-redefined]
+   46 | #define taskEXIT_CRITICAL() portEXIT_CRITICCAL()
+      |         ^
+../../Freertos/Source/include\portmacro.h(108): note: previous definition is here
+  108 | #define taskEXIT_CRITICAL()                       portEXIT_CRITICAL()
+      |         ^
+2 warnings generated.
+compiling main.c...
+linking...
+.\RTE\Device\ARMCM3\ARMCM3_ac6.sct.base@1.0.0(19): warning: L6314W: No section matches pattern *(.bss.noinit).
+Program Size: Code=324 RO-data=992 RW-data=4 ZI-data=3652  
+Finished: 0 information, 1 warning and 0 error messages.
+".\Objects\Fire_FreeRTOS.axf" - 0 Error(s), 3 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.2.0.pack
+                ARM::CMSIS@6.2.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.1.1
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.Cortex_DFP.1.1.0.pack
+                ARM::Cortex_DFP@1.1.0
+                ARM Cortex Reference Subsystems Device Family Pack
+   * Component: Startup Variant: C Startup Version: 2.2.0
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_Target_1
+  C:/Users/user/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include
+  C:/Users/user/AppData/Local/Arm/Packs/ARM/Cortex_DFP/1.1.0/Device/ARMCM3/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@6.1.1
+
+   * Component: ARM::Device:Startup&C Startup@2.2.0
+      Include file:  Device/ARMCM3/Include/ARMCM3.h
+      Source file:   Device/ARMCM3/Source/system_ARMCM3.c
+      Source file:   Device/ARMCM3/Source/startup_ARMCM3.c
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>

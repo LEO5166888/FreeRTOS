@@ -1,0 +1,416 @@
+Component: Arm Compiler for Embedded 6.24 Tool: armlink [5f371500]
+
+==============================================================================
+
+Section Cross References
+
+    main.o(.text.main) refers to task.o(.text.prvInitialiseTaskLists) for prvInitialiseTaskLists
+    main.o(.text.main) refers to main.o(.bss.Task1TCB) for Task1TCB
+    main.o(.text.main) refers to main.o(.bss.Task1Stack) for Task1Stack
+    main.o(.text.main) refers to main.o(.text.Task1_Entry) for Task1_Entry
+    main.o(.text.main) refers to task.o(.text.xTaskCreateStatic) for xTaskCreateStatic
+    main.o(.text.main) refers to main.o(.bss.Task1_Handle) for Task1_Handle
+    main.o(.text.main) refers to task.o(.bss.pxReadyTaskLists) for pxReadyTaskLists
+    main.o(.text.main) refers to list.o(.text.vListInsertEnd) for vListInsertEnd
+    main.o(.text.main) refers to main.o(.bss.Task2TCB) for Task2TCB
+    main.o(.text.main) refers to main.o(.bss.Task2Stack) for Task2Stack
+    main.o(.text.main) refers to main.o(.text.Task2_Entry) for Task2_Entry
+    main.o(.text.main) refers to main.o(.bss.Task2_handle) for Task2_handle
+    main.o(.text.main) refers to task.o(.text.vTaskStartScheduler) for vTaskStartScheduler
+    main.o(.ARM.exidx.text.main) refers to main.o(.text.main) for [Anonymous Symbol]
+    main.o(.text.Task1_Entry) refers to main.o(.bss.flag1) for flag1
+    main.o(.ARM.exidx.text.Task1_Entry) refers to main.o(.text.Task1_Entry) for [Anonymous Symbol]
+    main.o(.text.Task2_Entry) refers to main.o(.bss.flag2) for flag2
+    main.o(.ARM.exidx.text.Task2_Entry) refers to main.o(.text.Task2_Entry) for [Anonymous Symbol]
+    main.o(.ARM.exidx.text.delay) refers to main.o(.text.delay) for [Anonymous Symbol]
+    port.o(.ARM.exidx.text.pxPortInitialiseStack) refers to port.o(.text.pxPortInitialiseStack) for [Anonymous Symbol]
+    port.o(.ARM.exidx.text.prvStartFirstTask) refers to port.o(.text.prvStartFirstTask) for [Anonymous Symbol]
+    port.o(.ARM.exidx.text.xPortStartScheduler) refers to port.o(.text.xPortStartScheduler) for [Anonymous Symbol]
+    port.o(.text.SVC_Handler) refers to task.o(.bss.pxCurrentTCB) for pxCurrentTCB
+    port.o(.ARM.exidx.text.SVC_Handler) refers to port.o(.text.SVC_Handler) for [Anonymous Symbol]
+    port.o(.text.PendSV_Handler) refers to task.o(.text.vTaskSwitchContext) for vTaskSwitchContext
+    port.o(.text.PendSV_Handler) refers to task.o(.bss.pxCurrentTCB) for pxCurrentTCB
+    port.o(.ARM.exidx.text.PendSV_Handler) refers to port.o(.text.PendSV_Handler) for [Anonymous Symbol]
+    list.o(.ARM.exidx.text.vListInitialise) refers to list.o(.text.vListInitialise) for [Anonymous Symbol]
+    list.o(.ARM.exidx.text.vListInitialiseItem) refers to list.o(.text.vListInitialiseItem) for [Anonymous Symbol]
+    list.o(.ARM.exidx.text.vListInsert) refers to list.o(.text.vListInsert) for [Anonymous Symbol]
+    list.o(.ARM.exidx.text.vListInsertEnd) refers to list.o(.text.vListInsertEnd) for [Anonymous Symbol]
+    task.o(.text.prvInitialiseTaskLists) refers to task.o(.bss.pxReadyTaskLists) for pxReadyTaskLists
+    task.o(.text.prvInitialiseTaskLists) refers to list.o(.text.vListInitialise) for vListInitialise
+    task.o(.ARM.exidx.text.prvInitialiseTaskLists) refers to task.o(.text.prvInitialiseTaskLists) for [Anonymous Symbol]
+    task.o(.text.xTaskCreateStatic) refers to port.o(.text.pxPortInitialiseStack) for pxPortInitialiseStack
+    task.o(.text.xTaskCreateStatic) refers to list.o(.text.vListInitialiseItem) for vListInitialiseItem
+    task.o(.ARM.exidx.text.xTaskCreateStatic) refers to task.o(.text.xTaskCreateStatic) for [Anonymous Symbol]
+    task.o(.text.vTaskStartScheduler) refers to task.o(.bss.pxCurrentTCB) for pxCurrentTCB
+    task.o(.text.vTaskStartScheduler) refers to main.o(.bss.Task1TCB) for Task1TCB
+    task.o(.text.vTaskStartScheduler) refers to port.o(.text.xPortStartScheduler) for xPortStartScheduler
+    task.o(.ARM.exidx.text.vTaskStartScheduler) refers to task.o(.text.vTaskStartScheduler) for [Anonymous Symbol]
+    task.o(.text.vTaskSwitchContext) refers to task.o(.bss.pxCurrentTCB) for pxCurrentTCB
+    task.o(.text.vTaskSwitchContext) refers to main.o(.bss.Task1TCB) for Task1TCB
+    task.o(.text.vTaskSwitchContext) refers to main.o(.bss.Task2TCB) for Task2TCB
+    task.o(.ARM.exidx.text.vTaskSwitchContext) refers to task.o(.text.vTaskSwitchContext) for [Anonymous Symbol]
+    task.o(.text.xTaskIncrementTick) refers to task.o(.bss.xTickCount) for xTickCount
+    task.o(.ARM.exidx.text.xTaskIncrementTick) refers to task.o(.text.xTaskIncrementTick) for [Anonymous Symbol]
+    startup_armcm3.o(.ARM.exidx.text.Default_Handler) refers to startup_armcm3.o(.text.Default_Handler) for [Anonymous Symbol]
+    startup_armcm3.o(.text.Reset_Handler) refers to system_armcm3.o(.text.SystemInit) for SystemInit
+    startup_armcm3.o(.text.Reset_Handler) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    startup_armcm3.o(.ARM.exidx.text.Reset_Handler) refers to startup_armcm3.o(.text.Reset_Handler) for [Anonymous Symbol]
+    startup_armcm3.o(.ARM.exidx.text.HardFault_Handler) refers to startup_armcm3.o(.text.HardFault_Handler) for [Anonymous Symbol]
+    startup_armcm3.o(RESET) refers to startup_armcm3.o(.text.Reset_Handler) for Reset_Handler
+    startup_armcm3.o(RESET) refers to startup_armcm3.o(.text.Default_Handler) for NMI_Handler
+    startup_armcm3.o(RESET) refers to startup_armcm3.o(.text.HardFault_Handler) for HardFault_Handler
+    startup_armcm3.o(RESET) refers to port.o(.text.SVC_Handler) for SVC_Handler
+    startup_armcm3.o(RESET) refers to port.o(.text.PendSV_Handler) for PendSV_Handler
+    system_armcm3.o(.text.SystemCoreClockUpdate) refers to system_armcm3.o(.data.SystemCoreClock) for SystemCoreClock
+    system_armcm3.o(.ARM.exidx.text.SystemCoreClockUpdate) refers to system_armcm3.o(.text.SystemCoreClockUpdate) for [Anonymous Symbol]
+    system_armcm3.o(.text.SystemInit) refers to startup_armcm3.o(RESET) for __Vectors
+    system_armcm3.o(.text.SystemInit) refers to system_armcm3.o(.data.SystemCoreClock) for SystemCoreClock
+    system_armcm3.o(.ARM.exidx.text.SystemInit) refers to system_armcm3.o(.text.SystemInit) for [Anonymous Symbol]
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry10a.o(.ARM.Collect$$$$0000000D) for __rt_final_cpp
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry11a.o(.ARM.Collect$$$$0000000F) for __rt_final_exit
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry7b.o(.ARM.Collect$$$$00000008) for _main_clock
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry8b.o(.ARM.Collect$$$$0000000A) for _main_cpp_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry9a.o(.ARM.Collect$$$$0000000B) for _main_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry5.o(.ARM.Collect$$$$00000004) for _main_scatterload
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry4.o(.ARM.Collect$$$$00000003) for _main_stk
+    entry4.o(.ARM.Collect$$$$00000003) refers to entry4.o(.ARM.Collect$$$$00002714) for __lit__00000000
+    entry4.o(__vectab_stack_and_reset_area) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    entry5.o(.ARM.Collect$$$$00000004) refers to init.o(.text) for __scatterload
+    entry9a.o(.ARM.Collect$$$$0000000B) refers to main.o(.text.main) for main
+    entry9b.o(.ARM.Collect$$$$0000000C) refers to main.o(.text.main) for main
+    init.o(.text) refers to entry5.o(.ARM.Collect$$$$00000004) for __main_after_scatterload
+
+
+==============================================================================
+
+Removing Unused input sections from the image.
+
+    Removing main.o(.text), (0 bytes).
+    Removing main.o(.ARM.exidx.text.main), (8 bytes).
+    Removing main.o(.ARM.exidx.text.Task1_Entry), (8 bytes).
+    Removing main.o(.ARM.exidx.text.Task2_Entry), (8 bytes).
+    Removing main.o(.text.delay), (26 bytes).
+    Removing main.o(.ARM.exidx.text.delay), (8 bytes).
+    Removing main.o(.ARM.use_no_argv), (4 bytes).
+    Removing port.o(.text), (0 bytes).
+    Removing port.o(.ARM.exidx.text.pxPortInitialiseStack), (8 bytes).
+    Removing port.o(.text.prvStartFirstTask), (32 bytes).
+    Removing port.o(.ARM.exidx.text.prvStartFirstTask), (8 bytes).
+    Removing port.o(.ARM.exidx.text.xPortStartScheduler), (8 bytes).
+    Removing port.o(.ARM.exidx.text.SVC_Handler), (8 bytes).
+    Removing port.o(.ARM.exidx.text.PendSV_Handler), (8 bytes).
+    Removing list.o(.text), (0 bytes).
+    Removing list.o(.ARM.exidx.text.vListInitialise), (8 bytes).
+    Removing list.o(.ARM.exidx.text.vListInitialiseItem), (8 bytes).
+    Removing list.o(.text.vListInsert), (58 bytes).
+    Removing list.o(.ARM.exidx.text.vListInsert), (8 bytes).
+    Removing list.o(.ARM.exidx.text.vListInsertEnd), (8 bytes).
+    Removing task.o(.text), (0 bytes).
+    Removing task.o(.ARM.exidx.text.prvInitialiseTaskLists), (8 bytes).
+    Removing task.o(.ARM.exidx.text.xTaskCreateStatic), (8 bytes).
+    Removing task.o(.ARM.exidx.text.vTaskStartScheduler), (8 bytes).
+    Removing task.o(.ARM.exidx.text.vTaskSwitchContext), (8 bytes).
+    Removing task.o(.text.xTaskIncrementTick), (18 bytes).
+    Removing task.o(.ARM.exidx.text.xTaskIncrementTick), (8 bytes).
+    Removing task.o(.bss.xTickCount), (4 bytes).
+    Removing startup_armcm3.o(.text), (0 bytes).
+    Removing startup_armcm3.o(.ARM.exidx.text.Default_Handler), (8 bytes).
+    Removing startup_armcm3.o(.ARM.exidx.text.Reset_Handler), (8 bytes).
+    Removing startup_armcm3.o(.ARM.exidx.text.HardFault_Handler), (8 bytes).
+    Removing system_armcm3.o(.text), (0 bytes).
+    Removing system_armcm3.o(.text.SystemCoreClockUpdate), (20 bytes).
+    Removing system_armcm3.o(.ARM.exidx.text.SystemCoreClockUpdate), (8 bytes).
+    Removing system_armcm3.o(.ARM.exidx.text.SystemInit), (8 bytes).
+
+36 unused section(s) (total 346 bytes) removed from the image.
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry4.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry5.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11b.o ABSOLUTE
+    __tagsym$$used.0                         0x00000000   Number         0  startup_armcm3.o(RESET)
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    handlers.s                               0x00000000   Number         0  handlers.o ABSOLUTE
+    init.s                                   0x00000000   Number         0  init.o ABSOLUTE
+    list.c                                   0x00000000   Number         0  list.o ABSOLUTE
+    main.c                                   0x00000000   Number         0  main.o ABSOLUTE
+    port.c                                   0x00000000   Number         0  port.o ABSOLUTE
+    startup_ARMCM3.c                         0x00000000   Number         0  startup_armcm3.o ABSOLUTE
+    system_ARMCM3.c                          0x00000000   Number         0  system_armcm3.o ABSOLUTE
+    task.c                                   0x00000000   Number         0  task.o ABSOLUTE
+    .ARM.Collect$$$$00000000                 0x000003c0   Section        0  entry.o(.ARM.Collect$$$$00000000)
+    .ARM.Collect$$$$00000003                 0x000003c0   Section        4  entry4.o(.ARM.Collect$$$$00000003)
+    .ARM.Collect$$$$00000004                 0x000003c4   Section        4  entry5.o(.ARM.Collect$$$$00000004)
+    .ARM.Collect$$$$00000008                 0x000003c8   Section        0  entry7b.o(.ARM.Collect$$$$00000008)
+    .ARM.Collect$$$$0000000A                 0x000003c8   Section        0  entry8b.o(.ARM.Collect$$$$0000000A)
+    .ARM.Collect$$$$0000000B                 0x000003c8   Section        8  entry9a.o(.ARM.Collect$$$$0000000B)
+    __lit__00000000                          0x000003d0   Data           4  entry4.o(.ARM.Collect$$$$00002714)
+    .ARM.Collect$$$$0000000D                 0x000003d0   Section        0  entry10a.o(.ARM.Collect$$$$0000000D)
+    .ARM.Collect$$$$0000000F                 0x000003d0   Section        0  entry11a.o(.ARM.Collect$$$$0000000F)
+    .ARM.Collect$$$$00002714                 0x000003d0   Section        4  entry4.o(.ARM.Collect$$$$00002714)
+    .text                                    0x000003d4   Section       48  init.o(.text)
+    [Anonymous Symbol]                       0x00000404   Section        0  startup_armcm3.o(.text.Default_Handler)
+    [Anonymous Symbol]                       0x00000408   Section        0  startup_armcm3.o(.text.HardFault_Handler)
+    [Anonymous Symbol]                       0x00000410   Section        0  port.o(.text.PendSV_Handler)
+    pxCurrentTCBConst                        0x00000450   Number         0  port.o(.text.PendSV_Handler)
+    [Anonymous Symbol]                       0x00000458   Section        0  startup_armcm3.o(.text.Reset_Handler)
+    [Anonymous Symbol]                       0x00000470   Section        0  port.o(.text.SVC_Handler)
+    pxCurrentTCBConst2                       0x00000490   Number         0  port.o(.text.SVC_Handler)
+    [Anonymous Symbol]                       0x00000494   Section        0  system_armcm3.o(.text.SystemInit)
+    [Anonymous Symbol]                       0x000004bc   Section        0  main.o(.text.Task1_Entry)
+    [Anonymous Symbol]                       0x00000514   Section        0  main.o(.text.Task2_Entry)
+    [Anonymous Symbol]                       0x0000056c   Section        0  main.o(.text.main)
+    [Anonymous Symbol]                       0x00000608   Section        0  task.o(.text.prvInitialiseTaskLists)
+    [Anonymous Symbol]                       0x00000624   Section        0  port.o(.text.pxPortInitialiseStack)
+    [Anonymous Symbol]                       0x00000640   Section        0  list.o(.text.vListInitialise)
+    [Anonymous Symbol]                       0x00000658   Section        0  list.o(.text.vListInitialiseItem)
+    [Anonymous Symbol]                       0x00000660   Section        0  list.o(.text.vListInsertEnd)
+    [Anonymous Symbol]                       0x0000067c   Section        0  task.o(.text.vTaskStartScheduler)
+    [Anonymous Symbol]                       0x00000694   Section        0  task.o(.text.vTaskSwitchContext)
+    [Anonymous Symbol]                       0x000006b8   Section        0  port.o(.text.xPortStartScheduler)
+    [Anonymous Symbol]                       0x000006dc   Section        0  task.o(.text.xTaskCreateStatic)
+    i.__scatterload_copy                     0x0000070e   Section       14  handlers.o(i.__scatterload_copy)
+    i.__scatterload_null                     0x0000071c   Section        2  handlers.o(i.__scatterload_null)
+    i.__scatterload_zeroinit                 0x0000071e   Section       14  handlers.o(i.__scatterload_zeroinit)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv4$P$D$K$B$S$PE$A:L22UL41UL21$X:L11$S22US41US21$IEEE1$IW$USESV6$~STKCKD$USESV7$~SHL$OTIME$MICROLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    __Vectors                                0x00000000   Data         960  startup_armcm3.o(RESET)
+    __cpp_initialize__aeabi_                  - Undefined Weak Reference
+    __cxa_finalize                            - Undefined Weak Reference
+    __decompress                              - Undefined Weak Reference
+    _clock_init                               - Undefined Weak Reference
+    _microlib_exit                            - Undefined Weak Reference
+    __main                                   0x000003c1   Thumb Code     0  entry.o(.ARM.Collect$$$$00000000)
+    _main_stk                                0x000003c1   Thumb Code     0  entry4.o(.ARM.Collect$$$$00000003)
+    _main_scatterload                        0x000003c5   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    __main_after_scatterload                 0x000003c9   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    _main_clock                              0x000003c9   Thumb Code     0  entry7b.o(.ARM.Collect$$$$00000008)
+    _main_cpp_init                           0x000003c9   Thumb Code     0  entry8b.o(.ARM.Collect$$$$0000000A)
+    _main_init                               0x000003c9   Thumb Code     0  entry9a.o(.ARM.Collect$$$$0000000B)
+    __rt_final_cpp                           0x000003d1   Thumb Code     0  entry10a.o(.ARM.Collect$$$$0000000D)
+    __rt_final_exit                          0x000003d1   Thumb Code     0  entry11a.o(.ARM.Collect$$$$0000000F)
+    __scatterload                            0x000003d5   Thumb Code    38  init.o(.text)
+    __scatterload_rt2                        0x000003d5   Thumb Code     0  init.o(.text)
+    Default_Handler                          0x00000405   Thumb Code     2  startup_armcm3.o(.text.Default_Handler)
+    NMI_Handler                              0x00000405   Thumb Code     2  startup_armcm3.o(.text.Default_Handler)
+    SysTick_Handler                          0x00000405   Thumb Code     2  startup_armcm3.o(.text.Default_Handler)
+    HardFault_Handler                        0x00000409   Thumb Code     2  startup_armcm3.o(.text.HardFault_Handler)
+    PendSV_Handler                           0x00000411   Thumb Code    70  port.o(.text.PendSV_Handler)
+    Reset_Handler                            0x00000459   Thumb Code    14  startup_armcm3.o(.text.Reset_Handler)
+    SVC_Handler                              0x00000471   Thumb Code    36  port.o(.text.SVC_Handler)
+    SystemInit                               0x00000495   Thumb Code    38  system_armcm3.o(.text.SystemInit)
+    Task1_Entry                              0x000004bd   Thumb Code    86  main.o(.text.Task1_Entry)
+    Task2_Entry                              0x00000515   Thumb Code    86  main.o(.text.Task2_Entry)
+    main                                     0x0000056d   Thumb Code   140  main.o(.text.main)
+    prvInitialiseTaskLists                   0x00000609   Thumb Code    26  task.o(.text.prvInitialiseTaskLists)
+    pxPortInitialiseStack                    0x00000625   Thumb Code    28  port.o(.text.pxPortInitialiseStack)
+    vListInitialise                          0x00000641   Thumb Code    22  list.o(.text.vListInitialise)
+    vListInitialiseItem                      0x00000659   Thumb Code     6  list.o(.text.vListInitialiseItem)
+    vListInsertEnd                           0x00000661   Thumb Code    26  list.o(.text.vListInsertEnd)
+    vTaskStartScheduler                      0x0000067d   Thumb Code    22  task.o(.text.vTaskStartScheduler)
+    vTaskSwitchContext                       0x00000695   Thumb Code    36  task.o(.text.vTaskSwitchContext)
+    xPortStartScheduler                      0x000006b9   Thumb Code    30  port.o(.text.xPortStartScheduler)
+    xTaskCreateStatic                        0x000006dd   Thumb Code    50  task.o(.text.xTaskCreateStatic)
+    __scatterload_copy                       0x0000070f   Thumb Code    14  handlers.o(i.__scatterload_copy)
+    __scatterload_null                       0x0000071d   Thumb Code     2  handlers.o(i.__scatterload_null)
+    __scatterload_zeroinit                   0x0000071f   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
+    Region$$Table$$Base                      0x0000072c   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x0000074c   Number         0  anon$$obj.o(Region$$Table)
+    SystemCoreClock                          0x20000000   Data           4  system_armcm3.o(.data.SystemCoreClock)
+    Task1Stack                               0x20000004   Data         512  main.o(.bss.Task1Stack)
+    Task1TCB                                 0x20000204   Data          32  main.o(.bss.Task1TCB)
+    Task1_Handle                             0x20000224   Data           4  main.o(.bss.Task1_Handle)
+    Task2Stack                               0x20000228   Data         512  main.o(.bss.Task2Stack)
+    Task2TCB                                 0x20000428   Data          32  main.o(.bss.Task2TCB)
+    Task2_handle                             0x20000448   Data           4  main.o(.bss.Task2_handle)
+    flag1                                    0x2000044c   Data           1  main.o(.bss.flag1)
+    flag2                                    0x2000044d   Data           1  main.o(.bss.flag2)
+    pxCurrentTCB                             0x20000450   Data           4  task.o(.bss.pxCurrentTCB)
+    pxReadyTaskLists                         0x20000454   Data         100  task.o(.bss.pxReadyTaskLists)
+    Image$$ARM_LIB_STACK$$ZI$$Limit          0x20040000   Number         0  anon$$obj.o ABSOLUTE
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x000003c1
+
+  Load Region LR_ROM (Base: 0x00000000, Size: 0x00000750, Max: 0x00080000, ABSOLUTE)
+
+    Execution Region ER_ROM (Exec base: 0x00000000, Load base: 0x00000000, Size: 0x0000074c, Max: 0x00080000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x00000000   0x00000000   0x000003c0   Data   RO           90    RESET               startup_armcm3.o
+    0x000003c0   0x000003c0   0x00000000   Code   RO          109  * .ARM.Collect$$$$00000000  mc_w.l(entry.o)
+    0x000003c0   0x000003c0   0x00000004   Code   RO          112    .ARM.Collect$$$$00000003  mc_w.l(entry4.o)
+    0x000003c4   0x000003c4   0x00000004   Code   RO          115    .ARM.Collect$$$$00000004  mc_w.l(entry5.o)
+    0x000003c8   0x000003c8   0x00000000   Code   RO          117    .ARM.Collect$$$$00000008  mc_w.l(entry7b.o)
+    0x000003c8   0x000003c8   0x00000000   Code   RO          119    .ARM.Collect$$$$0000000A  mc_w.l(entry8b.o)
+    0x000003c8   0x000003c8   0x00000008   Code   RO          120    .ARM.Collect$$$$0000000B  mc_w.l(entry9a.o)
+    0x000003d0   0x000003d0   0x00000000   Code   RO          122    .ARM.Collect$$$$0000000D  mc_w.l(entry10a.o)
+    0x000003d0   0x000003d0   0x00000000   Code   RO          124    .ARM.Collect$$$$0000000F  mc_w.l(entry11a.o)
+    0x000003d0   0x000003d0   0x00000004   Code   RO          113    .ARM.Collect$$$$00002714  mc_w.l(entry4.o)
+    0x000003d4   0x000003d4   0x00000030   Code   RO          126    .text               mc_w.l(init.o)
+    0x00000404   0x00000404   0x00000002   Code   RO           84    .text.Default_Handler  startup_armcm3.o
+    0x00000406   0x00000406   0x00000002   PAD
+    0x00000408   0x00000408   0x00000002   Code   RO           88    .text.HardFault_Handler  startup_armcm3.o
+    0x0000040a   0x0000040a   0x00000006   PAD
+    0x00000410   0x00000410   0x00000046   Code   RO           37    .text.PendSV_Handler  port.o
+    0x00000456   0x00000456   0x00000002   PAD
+    0x00000458   0x00000458   0x0000000e   Code   RO           86    .text.Reset_Handler  startup_armcm3.o
+    0x00000466   0x00000466   0x0000000a   PAD
+    0x00000470   0x00000470   0x00000024   Code   RO           35    .text.SVC_Handler   port.o
+    0x00000494   0x00000494   0x00000026   Code   RO          100    .text.SystemInit    system_armcm3.o
+    0x000004ba   0x000004ba   0x00000002   PAD
+    0x000004bc   0x000004bc   0x00000056   Code   RO            6    .text.Task1_Entry   main.o
+    0x00000512   0x00000512   0x00000002   PAD
+    0x00000514   0x00000514   0x00000056   Code   RO            8    .text.Task2_Entry   main.o
+    0x0000056a   0x0000056a   0x00000002   PAD
+    0x0000056c   0x0000056c   0x0000009c   Code   RO            4    .text.main          main.o
+    0x00000608   0x00000608   0x0000001a   Code   RO           63    .text.prvInitialiseTaskLists  task.o
+    0x00000622   0x00000622   0x00000002   PAD
+    0x00000624   0x00000624   0x0000001c   Code   RO           29    .text.pxPortInitialiseStack  port.o
+    0x00000640   0x00000640   0x00000016   Code   RO           47    .text.vListInitialise  list.o
+    0x00000656   0x00000656   0x00000002   PAD
+    0x00000658   0x00000658   0x00000006   Code   RO           49    .text.vListInitialiseItem  list.o
+    0x0000065e   0x0000065e   0x00000002   PAD
+    0x00000660   0x00000660   0x0000001a   Code   RO           53    .text.vListInsertEnd  list.o
+    0x0000067a   0x0000067a   0x00000002   PAD
+    0x0000067c   0x0000067c   0x00000016   Code   RO           67    .text.vTaskStartScheduler  task.o
+    0x00000692   0x00000692   0x00000002   PAD
+    0x00000694   0x00000694   0x00000024   Code   RO           69    .text.vTaskSwitchContext  task.o
+    0x000006b8   0x000006b8   0x00000024   Code   RO           33    .text.xPortStartScheduler  port.o
+    0x000006dc   0x000006dc   0x00000032   Code   RO           65    .text.xTaskCreateStatic  task.o
+    0x0000070e   0x0000070e   0x0000000e   Code   RO          130    i.__scatterload_copy  mc_w.l(handlers.o)
+    0x0000071c   0x0000071c   0x00000002   Code   RO          131    i.__scatterload_null  mc_w.l(handlers.o)
+    0x0000071e   0x0000071e   0x0000000e   Code   RO          132    i.__scatterload_zeroinit  mc_w.l(handlers.o)
+    0x0000072c   0x0000072c   0x00000020   Data   RO          129    Region$$Table       anon$$obj.o
+
+
+    Execution Region RW_NOINIT (Exec base: 0x20000000, Load base: 0x0000074c, Size: 0x00000000, Max: 0x0003f200, ABSOLUTE, UNINIT)
+
+    **** No section assigned to this execution region ****
+
+
+    Execution Region RW_RAM (Exec base: 0x20000000, Load base: 0x0000074c, Size: 0x000004b8, Max: 0x0003f200, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000000   0x0000074c   0x00000004   Data   RW          102    .data.SystemCoreClock  system_armcm3.o
+    0x20000004        -       0x00000200   Zero   RW           14    .bss.Task1Stack     main.o
+    0x20000204        -       0x00000020   Zero   RW           15    .bss.Task1TCB       main.o
+    0x20000224        -       0x00000004   Zero   RW           16    .bss.Task1_Handle   main.o
+    0x20000228        -       0x00000200   Zero   RW           17    .bss.Task2Stack     main.o
+    0x20000428        -       0x00000020   Zero   RW           18    .bss.Task2TCB       main.o
+    0x20000448        -       0x00000004   Zero   RW           19    .bss.Task2_handle   main.o
+    0x2000044c        -       0x00000001   Zero   RW           12    .bss.flag1          main.o
+    0x2000044d        -       0x00000001   Zero   RW           13    .bss.flag2          main.o
+    0x2000044e   0x00000750   0x00000002   PAD
+    0x20000450        -       0x00000004   Zero   RW           73    .bss.pxCurrentTCB   task.o
+    0x20000454        -       0x00000064   Zero   RW           74    .bss.pxReadyTaskLists  task.o
+
+
+    Execution Region ARM_LIB_HEAP (Exec base: 0x200004b8, Load base: 0x00000750, Size: 0x00000c00, Max: 0x00000c00, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x200004b8        -       0x00000c00   Zero   RW            1    ARM_LIB_HEAP.bss    anon$$obj.o
+
+
+    Execution Region ARM_LIB_STACK (Exec base: 0x2003fe00, Load base: 0x00000750, Size: 0x00000200, Max: 0x00000200, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x2003fe00        -       0x00000200   Zero   RW            2    ARM_LIB_STACK.bss   anon$$obj.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+        54          0          0          0          0       1753   list.o
+       328         16          0          0       1098       2411   main.o
+       170         12          0          0          0       1484   port.o
+        18          0        960          0          0        943   startup_armcm3.o
+        38          0          0          4          0       1501   system_armcm3.o
+       134          0          0          0        104       2834   task.o
+
+    ----------------------------------------------------------------------
+       778         28        992          4       4788      10926   Object Totals
+         0          0         32          0       3584          0   (incl. Generated)
+        36          0          0          0          2          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+         0          0          0          0          0          0   entry.o
+         0          0          0          0          0          0   entry10a.o
+         0          0          0          0          0          0   entry11a.o
+         8          4          0          0          0          0   entry4.o
+         4          0          0          0          0          0   entry5.o
+         0          0          0          0          0          0   entry7b.o
+         0          0          0          0          0          0   entry8b.o
+         8          4          0          0          0          0   entry9a.o
+        30          0          0          0          0          0   handlers.o
+        48         10          0          0          0         68   init.o
+
+    ----------------------------------------------------------------------
+        98         18          0          0          0         68   Library Totals
+         0          0          0          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+        98         18          0          0          0         68   mc_w.l
+
+    ----------------------------------------------------------------------
+        98         18          0          0          0         68   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+       876         46        992          4       4788      11098   Grand Totals
+       876         46        992          4       4788      11098   ELF Image Totals
+       876         46        992          4          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                 1868 (   1.82kB)
+    Total RW  Size (RW Data + ZI Data)              4792 (   4.68kB)
+    Total ROM Size (Code + RO Data + RW Data)       1872 (   1.83kB)
+
+==============================================================================
+
